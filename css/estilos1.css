@@ -1,0 +1,21 @@
+body{
+    background-color: #e6d11c;
+}
+h1{
+    color: red;
+}
+h2{
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+p{
+    background-color: yellow;
+}
+img{
+    width: 100px;
+    height: 100px;
+}
+.prueba{
+    background-color: blue;
+    font-family: Georgia;
+    font-size: 30px;
+}
